@@ -6,5 +6,16 @@
 }
 
 body{
-    background: #20be07;
+    background: #bceeb5;
+}
+.card{
+    width:90%;
+    max-width: 500px;
+    background: linear-gradient(135deg, #5e66e1, #7ddc2a);
+    color:#fff;
+    margin: 180px auto 0;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+
 }
