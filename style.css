@@ -17,5 +17,11 @@ body{
     border-radius: 20px;
     padding: 58px 30px;
     text-align: center;
+}
 
+.search{
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
 }
