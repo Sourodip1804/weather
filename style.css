@@ -11,7 +11,7 @@ body{
 .card{
     width:90%;
     max-width: 500px;
-    background: linear-gradient(135deg, #5e66e1, #7ddc2a);
+    background: linear-gradient(135deg, #5e66e1, #9217c7);
     color:#fff;
     margin: 180px auto 0;
     border-radius: 20px;
@@ -86,4 +86,10 @@ body{
 .col img{
     width: 64px;
     margin-right: 10px;
+}
+
+.humidity, .wind{
+    font-size: 30px;
+    font-weight: 500;
+    margin-top: 10px;
 }
