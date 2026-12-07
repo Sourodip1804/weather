@@ -42,3 +42,5 @@ async function checkWeather(city) {
 searchBtn.addEventListener("click", () => {
   checkWeather(searchBox.value);
 });
+
+// this is a simple weather app that uses the OpenWeatherMap API to fetch and display weather information for a specified city. The app includes a search functionality where users can input a city name, and upon clicking the search button, it retrieves the current weather data for that city. The app displays the city name, temperature, humidity, wind speed, and an appropriate weather icon based on the current weather conditions. If the city is not found, an error message is displayed.
